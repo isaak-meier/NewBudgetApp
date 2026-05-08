@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build NewBudgetApp (xcodebuild)",
+      "type": "shell",
+      "command": "xcodebuild",
+      "args": [
+        "-scheme",
+        "NewBudgetApp",
+        "-project",
+        "${workspaceFolder}/NewBudgetApp.xcodeproj",
+        "-destination",
+        "generic/platform=iOS Simulator",
+        "-configuration",
+        "Debug",
+        "build"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": false
+      }
+    }
+  ]
+}
